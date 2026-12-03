@@ -36,5 +36,50 @@ Run the following commands on your terminal.
 Note: Kali is case sensitive and panctuations must be correct. 
 Sudo commands will require root password.
 ```bash
-> sudo apt install libimage-exiftool-perl -y
+sudo apt install libimage-exiftool-perl -y
 ```
+# 3. Confirm installation
+Run the command:
+```bash
+exiftool -ver
+```
+If the installation was successful it should display the installed version.
+# 4. Create a working directory
+Create a directory to us e as the working space for the pracrical on tour desktop.
+- Move to the desktop
+```bash
+cd Desktop
+```
+create the directory
+```bash
+mkdir Forensics_lab
+```
+move to the Forensics_lab directory
+```bash
+cd Forensics_lab
+```
+create another directory called samples
+```bash
+mkdir samples
+cd samples
+```
+# 5. Add the sample files
+- One image
+-One video
+- one document
+**Note** Use files you own or have full authorisation to use. 
+- Transfer the files to the directory **samples** using the file manager.
+# 6. Verify and identify the sample files
+Run the command
+```bash
+ls -lh
+```
+This will list all files in the working directory and their properties.
+Run the command
+```bash
+file *
+```
+The output should list
+- files(image,video and document)
+- Their sizes and formats
+# 7. Extract the metadata
