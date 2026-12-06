@@ -128,7 +128,7 @@ Once done confirm that the data has been extracted to the relevant text files by
 ls -lh *txt
 ```
 # 9. Metadata removal
-Run the command:
+Run the command :
 ```bash
 exiftool -all= -o 'new file name' 'current file name'
 ```
