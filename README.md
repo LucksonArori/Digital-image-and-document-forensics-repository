@@ -83,3 +83,58 @@ The output should list
 - files(image,video and document)
 - Their sizes and formats
 # 7. Extract the metadata
+# a. For the image
+Run the command:
+```bash
+exiftool 'image name'
+```
+**Note:** The image name should be coppied in complete including the format like '.jpg' or '.png'
+- The resulting information shows the available metadata for the image as shown below
+- investigation also includes geographical information that is: longitude and latitude
+# b. For the video
+Run the command:
+```bash
+exiftool 'video name'
+```
+**Note:** The video name should be coppied in complete including the format like '.mp4' or '.mkv'
+- The resulting information shows the available metadata for the video as shown below
+- investigation also includes geographical information that is: longitude and latitude
+# c. For the document
+Run the command: 
+```bash
+exiftool 'document name'
+```
+**Note:** The document name should be coppied in complete including the format like '.doc' or '.pdf'
+- The resulting information shows the available metadata for the document as shown below
+# 8. Extracting file metadata
+- Metadata extracted from a file requires creating a .txt file that carries the information
+# a. For the image
+Run the command:
+```bash
+exiftool 'image name'>imagedata.txt
+```
+# b. For the video
+Run the command:
+```bash
+exiftool 'video name'>videodata.txt
+```
+# c. For the document
+Run the command:
+```bash
+exiftool 'document name'>documentdata.txt
+```
+Once done confirm that the data has been extracted to the relevant text files by running the command
+```bash
+ls -lh *txt
+```
+# 9. Metadata removal
+Run the command:
+```bash
+exiftool -all= -o 'new file name' 'current file name'
+```
+**Note:** When entering file names include the formats as shown below.
+- The new file with the metadata removed is called first then the file being worked on follows.
+- To confirm if successfully done check the metadata for the new file by running the command
+```bash
+exiftool 'new file name'
+```
