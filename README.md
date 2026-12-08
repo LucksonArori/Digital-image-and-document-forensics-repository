@@ -165,5 +165,5 @@ The process requires several **ethical considerations** including:
 - Always keep clear documentation of chain of custody handling for all data
 - Use write blockers to mantain data integrity
 - Only investigate on data you own or have clear authorization to work on
-Metadata is used and created for every file and data we handle on a daily basis. It can be used to create and trace digital footprints. Professionals should be keen on the data they create and use digitally.
+- Metadata is used and created for every file and data we handle on a daily basis. It can be used to create and trace digital footprints. Professionals should be keen on the data they create and use digitally.
 - **NOTE: **Because metadata can be altered or deleted be sure to trust the sources of any data you are trying to investigate.
