@@ -157,4 +157,13 @@ exiftool 'new file name'
 exiftool 'Original file name'
 ```
 ![alt text](jpg1-1.png)
-- **NOTE:** The sample above shows the image .jpg that i used to review metadata in step 7. The displayed result is only partial and the complete results can be viewed on the metadata view part
+- **NOTE:** The sample above shows the image .jpg that i used to review metadata in step 7. The displayed result is only partial and the complete results can be viewed on the metadata view part.
+# 10. Conclusion and Take aways
+This forensics lab can be used for forensic research, personal research and evidence handling.
+The process requires several **ethical considerations** including:
+- Always work with copies and not the original files or data.
+- Always keep clear documentation of chain of custody handling for all data
+- Use write blockers to mantain data integrity
+- Only investigate on data you own or have clear authorization to work on
+Metadata is used and created for every file and data we handle on a daily basis. It can be used to create and trace digital footprints. Professionals should be keen on the data they create and use digitally.
+- **NOTE: **Because metadata can be altered or deleted be sure to trust the sources of any data you are trying to investigate.
