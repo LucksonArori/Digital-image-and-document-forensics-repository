@@ -44,6 +44,7 @@ Run the command:
 ```bash
 exiftool -ver
 ```
+![alt text](Verification.png)
 If the installation was successful it should display the installed version.
 # 4. Create a working directory
 Create a directory to us e as the working space for the pracrical on tour desktop.
@@ -64,6 +65,7 @@ create another directory called samples
 mkdir samples
 cd samples
 ```
+![alt text](Directory.png)
 # 5. Add the sample files
 - One image
 -One video
@@ -75,11 +77,13 @@ Run the command
 ```bash
 ls -lh
 ```
+![alt text](Listing.png)
 This will list all files in the working directory and their properties.
 Run the command
 ```bash
 file *
 ```
+![alt text](List2.png)
 The output should list
 - files(image,video and document)
 - Their sizes and formats
@@ -91,7 +95,9 @@ exiftool 'image name'
 ```
 **Note:** The image name should be coppied in complete including the format like '.jpg' or '.png'
 - The resulting information shows the available metadata for the image as shown below
+![alt text](jpg1.png)
 - investigation also includes geographical information that is: longitude and latitude
+![alt text](jpg2.png)
 # b. For the video
 Run the command:
 ```bash
@@ -99,7 +105,9 @@ exiftool 'video name'
 ```
 **Note:** The video name should be coppied in complete including the format like '.mp4' or '.mkv'
 - The resulting information shows the available metadata for the video as shown below
+![alt text](mp41.png)
 - investigation also includes geographical information that is: longitude and latitude
+![alt text](mp42.png)
 # c. For the document
 Run the command: 
 ```bash
@@ -107,6 +115,7 @@ exiftool 'document name'
 ```
 **Note:** The document name should be coppied in complete including the format like '.doc' or '.pdf'
 - The resulting information shows the available metadata for the document as shown below
+![alt text](pdf1.png)
 # 8. Extracting file metadata
 - Metadata extracted from a file requires creating a .txt file that carries the information
 # a. For the image
@@ -124,18 +133,28 @@ Run the command:
 ```bash
 exiftool 'document name'>documentdata.txt
 ```
+![alt text](<extract data-1.png>)
 Once done confirm that the data has been extracted to the relevant text files by running the command
 ```bash
 ls -lh *txt
 ```
+![alt text](confirmextract-1.png)
 # 9. Metadata removal
 Run the command :
 ```bash
 exiftool -all= -o 'new file name' 'current file name'
 ```
+![alt text](removal.png)
 **Note:** When entering file names include the formats as shown below.
 - The new file with the metadata removed is called first then the file being worked on follows.
 - To confirm if successfully done check the metadata for the new file by running the command
 ```bash
 exiftool 'new file name'
 ```
+![alt text](removalresult.png)
+- Also run the following command to check against the original file and compare the difference
+```bash
+exiftool 'Original file name'
+```
+![alt text](jpg1-1.png)
+- **NOTE:** The sample above shows the image .jpg that i used to review metadata in step 7. The displayed result is only partial and the complete results can be viewed on the metadata view part
