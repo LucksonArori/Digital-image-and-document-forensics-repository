@@ -38,6 +38,7 @@ Sudo commands will require root password.
 ```bash
 sudo apt install libimage-exiftool-perl -y
 ```
+![alt text](Installation.png)
 # 3. Confirm installation
 Run the command:
 ```bash
